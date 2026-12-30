@@ -185,7 +185,7 @@ export default function App() {
     <div id="school-records-app" className="min-h-screen bg-slate-50/50 flex flex-col justify-between font-sans selection:bg-indigo-100 selection:text-indigo-900">
       
       {/* Decorative top header line */}
-      <div id="top-decor-bar" className="h-[5px] bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 w-full" />
+      <div id="top-decor-bar" className="h-[5px] bg-[#1677ed] w-full" />
 
       {/* Main Container */}
       <div className="max-w-7xl w-full mx-auto p-4 md:p-8 space-y-6 flex-1">
@@ -234,7 +234,7 @@ export default function App() {
               onClick={() => handleSwitchMode(EvaluationMode.SUBJECT)}
               className={`flex-1 py-2 px-4 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition-all cursor-pointer ${
                 evaluationMode === EvaluationMode.SUBJECT
-                  ? "bg-white text-indigo-700 shadow-xs"
+                  ? "bg-indigo-600 text-white shadow-xs"
                   : "text-slate-500 hover:text-slate-700"
               }`}
             >
@@ -263,7 +263,7 @@ export default function App() {
         </header>
 
         {evaluationMode === EvaluationMode.CREATIVE ? (
-          <div className="bg-[#fcfdff] border border-slate-200/90 p-4 md:p-8 rounded-3xl shadow-xs min-h-[400px]">
+          <div className="bg-white border border-slate-200 p-4 md:p-8 rounded-2xl shadow-xs min-h-[400px]">
             <CreativePlayground />
           </div>
         ) : (
@@ -296,7 +296,7 @@ export default function App() {
         </nav>
 
         {/* Core Wizard Body */}
-        <main id="wizard-main-body" className="bg-white border border-slate-200 p-6 md:p-8 rounded-3xl shadow-sm min-h-[400px]">
+        <main id="wizard-main-body" className="bg-white border border-slate-200 p-4 sm:p-6 md:p-8 rounded-2xl shadow-sm min-h-[400px]">
           
           {/* STEP 1: SMART IMPORT (PDF / Image / Excel paste landing page) */}
           {currentStep === "import" && (
@@ -316,7 +316,7 @@ export default function App() {
                   id="nav-btn-next-from-import-to-criteria"
                   type="button"
                   onClick={() => setCurrentStep("criteria")}
-                  className="px-5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
+                  className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
                 >
                   <span>
                     {evaluationMode === EvaluationMode.SUBJECT 
@@ -353,7 +353,7 @@ export default function App() {
                   id="nav-btn-next-to-students"
                   type="button"
                   onClick={() => setCurrentStep("students")}
-                  className="px-5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
+                  className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
                 >
                   <span>
                     {evaluationMode === EvaluationMode.SUBJECT 
@@ -398,7 +398,7 @@ export default function App() {
                   id="nav-btn-next-to-config"
                   type="button"
                   onClick={() => setCurrentStep("config")}
-                  className="px-5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
+                  className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold flex items-center gap-1 transition-all shadow-sm cursor-pointer"
                 >
                   <span>4단계: 종합 어조 및 효과</span>
                   <ArrowRight className="w-4 h-4" />

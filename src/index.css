@@ -1,1 +1,51 @@
 @import "tailwindcss";
+
+/* Bosco teacher-app palette: preserve the existing status colors and behavior. */
+@theme {
+  --color-indigo-50: #eef6ff;
+  --color-indigo-100: #e0efff;
+  --color-indigo-150: #d8eaff;
+  --color-indigo-200: #c5defa;
+  --color-indigo-300: #9bc7f5;
+  --color-indigo-400: #79b6f4;
+  --color-indigo-500: #1677ed;
+  --color-indigo-505: #0b65d4;
+  --color-indigo-550: #1260c4;
+  --color-indigo-600: #0b65d4;
+  --color-indigo-650: #1260c4;
+  --color-indigo-700: #1260c4;
+  --color-indigo-750: #0b4c9e;
+  --color-indigo-800: #0b4c9e;
+  --color-indigo-805: #0b4c9e;
+  --color-indigo-900: #0a356d;
+  --color-indigo-950: #071747;
+  --color-slate-50: #f8fbff;
+  --color-slate-100: #eef4fa;
+  --color-slate-200: #dce7f3;
+  --color-slate-400: #58708f;
+  --color-slate-500: #58708f;
+  --color-slate-600: #415c7c;
+  --color-slate-700: #263e5f;
+  --color-slate-800: #172b4d;
+  --color-slate-900: #071747;
+  --font-sans: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+#school-records-app {
+  background-color: #f8fbff;
+  color: #172b4d;
+}
+#main-header h1 { color: #071747; }
+#wizard-navigation-bar, #wizard-main-body { border-color: #dce7f3; }
+#school-records-app :is(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #1260c4;
+  outline-offset: 3px;
+}
+#global-footer.text-slate-400, #global-footer .text-slate-500 { color: #a8bfd8; }
+#global-footer .text-indigo-400 { color: #9bc7f5; }
+
+@media (max-width: 640px) {
+  #evaluation-mode-tab-group { flex-direction: column; max-width: none; }
+  #evaluation-mode-tab-group > button { min-height: 44px; }
+  #wizard-navigation-bar button { min-height: 44px; }
+}
